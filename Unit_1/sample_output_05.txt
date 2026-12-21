@@ -1,0 +1,12 @@
+Experiment 5: Student Performance Analysis
+
+  amit: marks = (92, 88, 90), average = 90.00
+  neha: marks = (75, 68, 72), average = 71.67
+  rahul: marks = (45, 50, 48), average = 47.67
+  priya: marks = (85, 78, 82), average = 81.67
+  rohit: marks = (35, 55, 60), average = 50.00
+  sneha: marks = (65, 58, 70), average = 64.33
+
+Toppers (average >= 80 and every subject >= 60): [amit,priya]
+Passed (every subject >= 40): [amit,neha,rahul,priya,sneha]
+Failed: [rohit]

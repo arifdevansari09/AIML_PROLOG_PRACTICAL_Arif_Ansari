@@ -1,0 +1,14 @@
+Age: 16
+Not Eligible for Voting
+Not Eligible for Driving
+Not Eligible for Employment
+
+Age: 18
+Eligible for Voting
+Eligible for Driving
+Eligible for Employment
+
+Age: 21
+Eligible for Voting
+Eligible for Driving
+Eligible for Employment

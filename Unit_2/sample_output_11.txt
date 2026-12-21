@@ -1,0 +1,8 @@
+Experiment 11: Map-Coloring Problem as a CSP (Backtracking Search)
+Total valid colourings: 6
+  A=red, B=green, C=blue, D=red
+  A=red, B=blue, C=green, D=red
+  A=green, B=red, C=blue, D=green
+  A=green, B=blue, C=red, D=green
+  A=blue, B=red, C=green, D=blue
+  A=blue, B=green, C=red, D=blue

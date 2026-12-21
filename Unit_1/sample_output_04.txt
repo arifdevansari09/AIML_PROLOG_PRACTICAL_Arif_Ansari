@@ -1,0 +1,39 @@
+Experiment 4: Timetable Database in Prolog
+
+Faculty:
+  ravi teaches artificial_intelligence
+  priya teaches machine_learning
+  amit teaches data_structure
+  neha teaches database_management
+  suresh teaches computer_networks
+
+Subjects:
+  ai = artificial_intelligence
+  ml = machine_learning
+  ds = data_structure
+  dbms = database_management
+  cn = computer_networks
+
+Classrooms:
+  c101 (block_a, capacity 60)
+  c102 (block_a, capacity 60)
+  c103 (block_a, capacity 60)
+  c104 (block_a, capacity 60)
+  c105 (block_a, capacity 60)
+
+Weekly timetable:
+  monday slot 1: ai (artificial_intelligence) by ravi in c101
+  monday slot 2: ml (machine_learning) by priya in c102
+  tuesday slot 1: ds (data_structure) by amit in c103
+  tuesday slot 2: dbms (database_management) by neha in c104
+  wednesday slot 1: cn (computer_networks) by suresh in c105
+
+Query: Which subjects does priya teach?
+  ml (machine_learning)
+
+Query: Which classes are held on tuesday?
+  slot 1: ds (data_structure) by amit
+  slot 2: dbms (database_management) by neha
+
+Query: Where is the DBMS class held?
+  c104 in block_a (capacity 60)

@@ -1,0 +1,7 @@
+Experiment 2 - Program 1: Basic Arithmetic Operations
+A = 20, B = 6
+Sum        = 26
+Difference = 14
+Product    = 120
+Quotient   = 3.3333333333333335
+Remainder  = 2

@@ -1,0 +1,18 @@
+Knowledge Base:
+C1: ['NOT Human(x)', 'Mortal(x)']
+C2: ['Human(Ram)']
+Goal: Mortal(Ram)
+
+--- Unification ---
+Substitution: {'x': 'Ram'}
+After Unification: ['NOT Human(Ram)', 'Mortal(Ram)']
+
+--- Resolution ---
+C1: ['NOT Human(Ram)', 'Mortal(Ram)']
+C2: ['Human(Ram)']
+After First Resolution: ['Mortal(Ram)']
+
+Negated Goal: NOT Mortal(Ram)
+After Second Resolution: Empty Clause (NIL)
+
+Ram is Mortal is PROVED!

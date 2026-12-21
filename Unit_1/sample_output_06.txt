@@ -1,0 +1,3 @@
+Experiment 6: BFS Shortest Path in Prolog
+Shortest path from bhilai to korba: [bhilai,raipur,bilaspur,korba]
+Shortest path from bhilai to rajnandgaon: [bhilai,durg,rajnandgaon]
