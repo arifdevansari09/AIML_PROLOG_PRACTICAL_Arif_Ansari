@@ -1,2 +1,0 @@
-Experiment 8: Depth First Search (DFS) in Prolog
-DFS traversal order starting from a: [a,b,d,e,c]

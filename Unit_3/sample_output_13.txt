@@ -1,7 +1,0 @@
-Initial State: ['CLEAR(B)', 'CLEAR(C)', 'HAND_EMPTY', 'ON(A,TABLE)', 'ON(B,TABLE)', 'ON(C,A)']
-Action: Move C to Table
-Action: Move B on C
-Action: Move A on B
-
-Final State: ['CLEAR(A)', 'HAND_EMPTY', 'ON(A,B)', 'ON(B,C)', 'ON(C,TABLE)']
-Goal Achieved: True

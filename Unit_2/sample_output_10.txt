@@ -1,3 +1,0 @@
-Experiment 10: Simulated Annealing vs Hill Climbing
-Simulated Annealing Path: [a,c,e,f]  (final heuristic = 0)
-Hill Climbing Path:       [a,b,e,f]  (final heuristic = 0)

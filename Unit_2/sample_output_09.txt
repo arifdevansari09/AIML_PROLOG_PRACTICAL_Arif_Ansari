@@ -1,2 +1,0 @@
-Experiment 9: Hill Climbing Algorithm in Prolog
-Hill Climbing Path found: [a,b,e,f]

@@ -1,2 +1,0 @@
-Experiment 7: Best First Search in Prolog
-Best First Search path from a to g: [a,b,e,g]
