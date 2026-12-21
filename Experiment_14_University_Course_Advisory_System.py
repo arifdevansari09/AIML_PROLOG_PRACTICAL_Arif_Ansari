@@ -1,62 +1,29 @@
-"""
-Experiment 14: University Course Advisory System
-Name        : Arif Ansari
-Roll Number : Ru-26-02883
+# ============================================================
+# Name        : Arif Ansari
+# Roll Number : Ru-26-02883
+# ============================================================
+# University Course Advisory System
 
-Recommends an elective course based on the student's area of interest.
-Run with --demo to see a sample non-interactive demonstration.
-"""
+print("Welcome to Course Advisory System")
+print("Choose your interest:")
+print("1. Artificial Intelligence")
+print("2. Data Analysis")
+print("3. Cyber Security")
+print("4. Web Development")
 
-import sys
+interest = input("Enter your interest: ").lower()
 
-MENU = [
-    ("Artificial Intelligence", "Machine Learning"),
-    ("Data Analysis", "Data Science"),
-    ("Cyber Security", "Network Security"),
-    ("Web Development", "Full Stack Development"),
-]
+if interest == "artificial intelligence" or interest == "1":
+    print("Recommended Elective: Machine Learning")
 
+elif interest == "data analysis" or interest == "2":
+    print("Recommended Elective: Data Science")
 
-def show_menu():
-    print("Welcome to Course Advisory System")
-    print("Choose your interest:")
-    for number, (interest, _) in enumerate(MENU, start=1):
-        print(f"{number}. {interest}")
+elif interest == "cyber security" or interest == "3":
+    print("Recommended Elective: Network Security")
 
+elif interest == "web development" or interest == "4":
+    print("Recommended Elective: Full Stack Development")
 
-def recommend(interest):
-    """Return the recommended elective for the given interest, or None."""
-    choice = interest.strip().lower()
-    for number, (name, elective) in enumerate(MENU, start=1):
-        if choice in (str(number), name.lower()):
-            return elective
-    return None
-
-
-def show_recommendation(interest):
-    recommendation = recommend(interest)
-    if recommendation:
-        print(f"Recommended Elective: {recommendation}")
-    else:
-        print("Sorry, no course recommendation available.")
-
-
-def interactive():
-    show_menu()
-    interest = input("Enter your interest: ")
-    show_recommendation(interest)
-
-
-def demo():
-    show_menu()
-    for interest in ("1", "Artificial Intelligence", "Data Analysis",
-                     "Cyber Security", "Web Development", "5"):
-        print(f"\nEnter your interest: {interest}")
-        show_recommendation(interest)
-
-
-if __name__ == "__main__":
-    if "--demo" in sys.argv:
-        demo()
-    else:
-        interactive()
+else:
+    print("Sorry, no course recommendation available.")

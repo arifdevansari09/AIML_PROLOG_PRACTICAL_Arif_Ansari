@@ -4,11 +4,11 @@
 **Roll Number:** Ru-26-02883
 
 This repository contains the AIML / Prolog practical experiments.
-Each program starts with a header containing the experiment title, student name, and roll number.
+The code is kept as provided in the source repository, with only the student details header
+added at the top of each file. All files are placed directly at the repository root.
 
-- **Prolog experiments (1-11)** are written for **SWI-Prolog**. They can be run
-  locally with SWI-Prolog or online at [SWISH](https://swish.swi-prolog.org/).
-- **Python experiments (13-18)** use only the Python standard library.
+- **Prolog experiments (1-11)**
+- **Python experiments (13-18)**
 - **Unit 1:** Experiments 1-6
 - **Unit 2:** Experiments 7-11 (Experiment 12 was not present in the source repository)
 - **Unit 3:** Experiments 13-18
@@ -63,54 +63,36 @@ AIML_PROLOG_PRACTICAL_Arif_Ansari/
 
 ## Requirements
 
-- **SWI-Prolog** (tested with SWI-Prolog 11.0.3) or an online SWI-Prolog environment such as [SWISH](https://swish.swi-prolog.org/)
-- **Python 3.10 or newer** (tested with Python 3.14); no third-party packages are needed
+- A **Prolog** environment (most files use standard Prolog / SWI-Prolog syntax; Experiments 2 and 6 use Turbo Prolog syntax)
+- **Python 3** for the Python experiments; no third-party packages are needed
 
 ## How to Run
 
 ### Prolog experiments
 
-Run any Prolog file from the repository root with SWI-Prolog:
+Open any `.pl` file in your Prolog environment (for example SWI-Prolog) and run its queries:
 
 ```bash
-swipl -q -s Experiment_01_Knowledge_Base_of_Facts.pl -t halt
-swipl -q -s Experiment_06_BFS_Shortest_Path.pl -t halt
-swipl -q -s Experiment_09_Hill_Climbing.pl -t halt
-swipl -q -s Experiment_10_Simulated_Annealing.pl -t halt
-swipl -q -s Experiment_11_Map_Coloring_CSP.pl -t halt
-```
-
-Each file calls `main` automatically on load. You can also open a file in SWISH or SWI-Prolog
-and call its predicates directly, for example:
-
-```prolog
-?- likes(ravi, X).
-?- classmates(ravi, X).
-?- map(A, B, C, D).
-?- hill_climb(a).
-?- simulated_annealing(a, 10.0, 0.9, 0.01).
+swipl Experiment_01_Knowledge_Base_of_Facts.pl
+swipl Experiment_03_List_Manipulation.pl
+swipl Experiment_08_DFS.pl
+swipl Experiment_09_Hill_Climbing.pl
+swipl Experiment_10_Simulated_Annealing.pl
+swipl Experiment_11_Map_Coloring_CSP.pl
 ```
 
 ### Python experiments
 
 ```bash
 python Experiment_13_Blocks_World_STRIPS.py
-
 python Experiment_14_University_Course_Advisory_System.py
-python Experiment_14_University_Course_Advisory_System.py --demo
-
 python Experiment_15_Unification_and_Resolution.py
 python Experiment_16_Semantic_Network_Forward_Chaining.py
-
 python Experiment_17_Legal_Eligibility_Checker.py
-python Experiment_17_Legal_Eligibility_Checker.py --demo
-
 python Experiment_18_Car_Fault_Diagnosis_Expert_System.py
-python Experiment_18_Car_Fault_Diagnosis_Expert_System.py --demo
 ```
 
-Experiments 14, 17, and 18 are interactive by default. Pass `--demo` to run their built-in
-sample cases non-interactively. All other scripts produce their output directly.
+Experiments 14, 17, and 18 ask for input from the keyboard when run.
 
 ## Notes
 
@@ -119,10 +101,12 @@ sample cases non-interactively. All other scripts produce their output directly.
 - **GitHub repository:** `AIML_PROLOG_PRACTICAL_Arif_Ansari`
 - **Unit grouping:** Unit 1 = Experiments 1-6; Unit 2 = Experiments 7-11;
   Unit 3 = Experiments 13-18.
+- The code is kept the same as the source repository; only the Name / Roll Number header was
+  added at the top of each file. File names were normalised (extra characters removed), and the
+  four files without an extension in the source (Experiments 15, 16, 17, 18) are included with
+  a `.py` extension.
+- Some programs in the source repository are partial or use Turbo Prolog syntax
+  (Experiments 2 and 6 use Turbo Prolog; Experiments 4, 5, and 16 contain partial code), so they
+  may need environment-specific adjustments to run.
 - Experiment 7 had no title in the source file; based on its implementation it is titled
   **Best First Search in Prolog**.
-- Experiment 15 was supplied without a file extension in the source repository and is included
-  here as a Python file.
-- A few source programs were incomplete (Experiments 4, 5, and 16) or used Turbo Prolog syntax
-  (Experiments 2 and 6). They were cleaned up and completed so that every program runs on
-  SWI-Prolog / Python.
